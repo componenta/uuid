@@ -1,16 +1,26 @@
 {
     "name": "componenta/uuid",
-    "description": "UUID value objects and generators for Componenta",
+    "description": "Componenta dependency provider for Ramsey UUID",
     "type": "library",
     "license": "MIT",
     "require": {
         "php": "^8.4",
+        "componenta/config": "^1.0 || ^2.0 || ^3.0 || ^4.0",
         "ramsey/uuid": "^4.9"
+    },
+    "conflict": {
+        "brick/math": "<0.8.16"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0"
     },
     "autoload": {
         "psr-4": {
             "Componenta\\Uuid\\": "src/"
         }
+    },
+    "scripts": {
+        "test": "@php vendor/bin/phpunit tests"
     },
     "minimum-stability": "stable",
     "extra": {

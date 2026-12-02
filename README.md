@@ -14,7 +14,7 @@ composer require componenta/uuid
 
 - PHP 8.4+
 - `ramsey/uuid`
-- Componenta config/DI integration when used through a container
+- `componenta/config` 1, 2, 3 or 4, with the PHP version required by the selected Config release
 
 ## Related Packages
 
@@ -42,3 +42,7 @@ $uuidFactory = $factory();
 ## Boundary
 
 The package does not define a Componenta UUID value object. It is a compatibility provider only. Prefer `componenta/identity` for framework-level identity contracts and domain UUID abstractions.
+
+Each direct factory call creates a Ramsey factory. UUID generation, parsing, and ordering follow the installed Ramsey release. Container-managed reuse follows the container's service lifetime.
+
+Composer selects Brick Math 0.8.16 or later. This supplies the byte conversion used by Ramsey UUIDv7 on 32-bit PHP.
