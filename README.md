@@ -14,7 +14,7 @@ composer require componenta/uuid
 
 - PHP 8.4+
 - `ramsey/uuid`
-- `componenta/config` 1, 2, 3 or 4, with the PHP version required by the selected Config release
+- `componenta/config` ^4.1
 
 ## Related Packages
 
